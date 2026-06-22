@@ -17,10 +17,10 @@
     
           {/* Hamburger button */}
           <button className="navbar__hamburger" onClick={toggleMenu}>
-            {menuOpen ? '✕' : '☰'}  ← show X when open, ☰ when closed
+            {menuOpen ? '✕' : '☰'} 
           </button>
     
-          <ul className={`navbar__links ${menuOpen ? "navbar__links--open" : ""}`}>
+          <ul className={`navbar__links ${menuOpen ? "open" : " "}`}>
             <li><a href="#hero"      onClick={() => setMenuOpen(false)}>Home</a></li>
             <li><a href="#about"     onClick={() => setMenuOpen(false)}>About</a></li>
             <li><a href="#skills"    onClick={() => setMenuOpen(false)}>Skills</a></li>
